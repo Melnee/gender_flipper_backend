@@ -1,0 +1,16 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    container_name: gender-flipper-frontend
+    ports:
+      - "3014:3014"
+    volumes:
+      - .:/gender_flipper_frontend
+      - /gender_flipper_frontend/node_modules
+    command: sh -c "yarn install && yarn dev --host"
+    stdin_open: true
+

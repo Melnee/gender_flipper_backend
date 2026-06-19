@@ -1,6 +1,6 @@
 FROM python:3.12-alpine
 
-WORKDIR /app
+WORKDIR /gender_flipper_backend
 
 RUN apk add --no-cache gcc g++ musl-dev libffi-dev bash
 
